@@ -1,4 +1,4 @@
-# Złota zasada
+## Złota zasada
 Niniejsze zalecenia mają na celu poprawienie czytelności kodu. Istnieją (rzadkie) sytuacje, w których nie osiągają swojego celu. Kiedy piszesz kod, twoim priorytetem powinna być jego czytelność dla niezaznajomionego czytelnika
 
 ## Styl kodu
