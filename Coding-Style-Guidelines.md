@@ -7,6 +7,9 @@ Styl kodu powinien być w pełni zgodny z konwencją [PEP 8](https://peps.python
 ## Type Hinty
 Stosujemy type-hinty zgodnie z konwencją [PEP 484](https://peps.python.org/pep-0484/)
 
+## Docstringi
+Stosujemy doscstringi zgodnie z konwencją [PEP 257](https://peps.python.org/pep-0257/)
+
 ## Cudzysłowy
 W przypadku zmiennych typu string stosujemy pojedyncze cudzysłowy dla pojedynczych znaków i podwójne cudzysłowy dla ciągów znaków 
 
