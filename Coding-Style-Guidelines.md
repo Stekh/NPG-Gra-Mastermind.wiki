@@ -19,10 +19,10 @@ x == y and y != z\
 x = a\*b + n\*m\
 -*WAŻNE* - ciągi wyrażeń oddzielone przecinkami i zawarte w nawiasie piszemy ze "zbędnym" kończącym przecinkiem, z każdym wyrażeniem i nawiasem w oddzielnej linijce:\
 \
-    SHAPES = [\
-        "circle",\
-        "square",\
-        ]\
+&ensp;&ensp;&ensp;&ensp;    SHAPES = [\
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        "circle",\
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        "square",\
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;        ]\
 \
 Taki zapis ułatwia modyfikacje listy w gicie\
 -*WAŻNE* Komentarze - fałszywy komentarz jest gorszy niż brak komentarza. Komentarze powinny być poprawnymi zdaniami. Komentarze muszą być jasne i zrozumiałe dla czytelnika niezaznajomionego z kodem. Komentarze piszemy w języku angielskim.\
