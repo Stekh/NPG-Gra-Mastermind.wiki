@@ -25,7 +25,7 @@ x = a\*b + n\*m
 SHAPES = [  
 &ensp;&ensp;&ensp;&ensp;"circle".  
 &ensp;&ensp;&ensp;&ensp;"square",  
-&ensp;&ensp;&ensp;&ensp;]  
+]  
   
 Taki zapis ułatwia modyfikacje listy w gicie  
 -*WAŻNE* Komentarze - fałszywy komentarz jest gorszy niż brak komentarza. Komentarze powinny być poprawnymi zdaniami. Komentarze muszą być jasne i zrozumiałe dla czytelnika niezaznajomionego z kodem. Komentarze piszemy w języku angielskim.  
