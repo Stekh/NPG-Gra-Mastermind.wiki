@@ -13,4 +13,4 @@ Stosujemy type hinty zgodnie ze standardem [PEP 484](https://peps.python.org/pep
 -Operatory: przypisania(=), zmieniającego przypisania(+=, -= itp.), porównania(==, <=, !=, is not, in itp.), oraz Boolowskie(and, not, or) powinne być poprzedzone i nastąpione spacją, np:\
 x == y and y != z\
 -W przypadku ciągów operacji o różnych priorytetach zaleca się grupowanie przy pomocy spacji poprzedzających i następujących operator o mniejszym prorytecie, np:\
-x = a*b + n*m
+x = a\*b + n\*m
