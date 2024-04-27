@@ -30,6 +30,4 @@ Taki zapis ułatwia modyfikacje listy w gicie\
 -Nazwy funkcji i zmiennych powinny być zapisane snake_case'm\
 -Nazwy stałych powinny być zapisane SNAKE_CASE'M_Z_DUŻEJ_LITERY\
 
-## Wybrane elementy konwencji PEP 484
--
 
