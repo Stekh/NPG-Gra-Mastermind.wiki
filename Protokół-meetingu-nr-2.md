@@ -11,6 +11,9 @@ Struktura pierwszego prototypu:
 -wyświetlana jest wiadomość o wygranej/przegranej  
 -wybranie pina polega na cyklu pomiędzy wszystkimi możliwościami  
 
+Testy:  
+Testy będą pisane w osobnych plikach, umieszczonych w podkatalogu "test"  
+
 # Rozpisano potrzebne taski  
 
 
