@@ -16,6 +16,7 @@ W przypadku zmiennych typu string stosujemy pojedyncze cudzysłowy dla pojedyncz
 ## Dodatkowe skrypty
 
 Wszystkie dodatkowe skrypty (pliki .py) mają być umieszczane w podkatalogu "src"  
+Skrypty z testami umieszczane mają być w podkatalogu "test"  
 
 ## Sprity  
 
