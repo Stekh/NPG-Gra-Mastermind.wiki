@@ -12,6 +12,14 @@ Stosujemy doscstringi zgodnie z konwencją [PEP 257](https://peps.python.org/pep
   
 ## Cudzysłowy  
 W przypadku zmiennych typu string stosujemy pojedyncze cudzysłowy dla pojedynczych znaków i podwójne cudzysłowy dla ciągów znaków  
+
+## Dodatkowe skrypty
+
+Wszystkie dodatkowe skrypty (pliki .py) mają być umieszczane w podkatalogu "src"  
+
+## Sprity  
+
+Sprity mają być umieszczane w podkatalogu "sprites"  
   
 ## Wybrane elementy konwencji PEP 8  
 -Standardowe wcięcie to 4 spacje. Nie używamy tabulatora  
