@@ -8,5 +8,5 @@
 8. Pozycja pionków gracza 2 nie precyzuje, do których pionków gracza 1 odnosi się gracz 2.
 9. Po zakończeniu pojedynczej rozgrywki, tzn. prawidłowego odgadnięcia ciągu lub po przekroczeniu limitu prób, gracze zamieniają się rolami, i rozgrywka następuje na nowo. Ilość zamian ustalono zgodnie z punktem 2.
 10. Grę wygrywa ten gracz, który po finalnej ustalonej rozgrywce ma większą ilość punktów.
-11. Parametry planszy i rozgrywki można odpowiednio dostosować w celu zwiększenia lub zmniejszenia poziomu trudności i złożoności gry.
+11. Gra ma trzy poziomy trudności: Łatwy na planszy 8x3, średni na planszy 8x4, i trudny na planszy 8x5.
 
