@@ -1,7 +1,7 @@
 # Setup
 Będziemy używać dwóch struktur danych.
-* Słownika answer_list przechowującego wszystkie możliwe układy kolorowych pionków.
-* Słownika score_dictionary o strukturze {guess: {answer: score}}. Guess i answer to elementy answer_list. Score to przechowuje liczbę białych i czarnych pionków, które otrzymane zostaną przy danej kombinacji guess i answer.
+* Listy answer_list przechowującej wszystkie możliwe układy kolorowych pionków.
+* Słownika score_dictionary o strukturze {guess: {answer: score}}. Guess i answer to elementy answer_list. Score przechowuje liczbę białych i czarnych pionków, które otrzymane zostaną przy danej kombinacji guess i answer.
 
 Kolory pionków są reprezentowane przez liczby naturalne, począwczy od '1'.
 
@@ -25,7 +25,7 @@ def minmax(score_dictionary) -> next_guess
     
         highlight the score with the most matching answers
 
-    From all higlighted score choose the one with least matching answers
+    From all higlighted scores choose the one with the least matching answers
 ```
 
 Jako następny ruch wybieramy kombinację zwracaną przez powyższą funkcję.
