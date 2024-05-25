@@ -1,0 +1,4 @@
+# Podsumowanie sprintu:
+
+
+# Nowe zadania
