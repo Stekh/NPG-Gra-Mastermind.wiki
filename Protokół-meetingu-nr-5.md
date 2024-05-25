@@ -2,6 +2,7 @@
 Część zadań z poprzedniego sprintu zostało wykonanych w terminie:
 - Ukrycie odgadywanej kombinacji (chyba że program został wywołany z argumentem --debug - do celów deweloperskich)
 - Dodanie napisu do wyświetlania na advance buttonie
+
 Nieukończone zadania:
 - Utworzenie menu do regulacji poziomu trudności
 - Dodanie algorytmu zgadującego kod
